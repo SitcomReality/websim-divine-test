@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Divine Tether</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="importmap">
+      {
+        "imports": {
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app">
+      <div class="scene">
+        <div class="aura"></div>
+        <div class="tether">
+          <div class="tether-line"></div>
+          <div class="tether-node tether-node--mortal"></div>
+          <div class="tether-node tether-node--divine"></div>
+        </div>
+
+        <div class="creature-frame">
+          <div class="creature-glow"></div>
+          <img id="creature-image" class="creature-image" alt="Dream-touched creature" />
+        </div>
+
+        <div class="text-panel">
+          <div id="stage-label" class="stage-label"></div>
+          <div id="stage-text" class="stage-text"></div>
+        </div>
+
+        <div class="stage-dots">
+          <button class="stage-dot" data-stage="0" aria-label="Mortal"></button>
+          <button class="stage-dot" data-stage="1" aria-label="Demideity"></button>
+          <button class="stage-dot" data-stage="2" aria-label="Celestial apex"></button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
