@@ -1,31 +1,29 @@
+import { coreLoopSection } from "./sectionCoreLoop.js";
+import { powersRiskSection } from "./sectionPowersRisk.js";
+import { scopeStructureSection } from "./sectionScopeStructure.js";
+
+// Each section is a small brainstorming chunk, sourced from its own module.
 const stages = [
   {
     id: 0,
-    label: "Mortal dreamling",
-    text:
-      "For reasons known only to the gods, some creatures are brushed by passing dreams. " +
-      "Most slumber on in obscurity, their potential unnoticed even by themselves.",
+    label: coreLoopSection.label,
+    text: coreLoopSection.text,
     image: "creature_base.png",
     imageScale: 1.02,
     glowBoost: 0.0
   },
   {
     id: 1,
-    label: "Divine tether",
-    text:
-      "On very rare occasions, a god takes notice. A fragile tether forms, and power begins to " +
-      "flow from the god's dreaming mind into the creature, elevating it to a demideity.",
+    label: powersRiskSection.label,
+    text: powersRiskSection.text,
     image: "creature_demideity.png",
     imageScale: 1.04,
     glowBoost: 0.18
   },
   {
     id: 2,
-    label: "Celestial scar",
-    text:
-      "If the creature draws too deeply, paranoid gods strike. Their clash scours reality itself, " +
-      "sometimes scarring the creature instead of destroying it—imbuing it with the very celestial " +
-      "might they feared.",
+    label: scopeStructureSection.label,
+    text: scopeStructureSection.text,
     image: "creature_celestial.png",
     imageScale: 1.08,
     glowBoost: 0.35
@@ -93,7 +91,7 @@ function nextStage() {
   setStage(nextIndex, { animateDirection: 1 });
 }
 
-// Tap / click cycle
+// Tap / click cycle between brainstorming sections
 frameEl.addEventListener("click", () => {
   nextStage();
 });
@@ -103,7 +101,7 @@ frameEl.addEventListener("touchend", (event) => {
   nextStage();
 });
 
-// Dots direct select
+// Dots direct select (jump to a specific brainstorming subsection)
 dots.forEach((dot) => {
   const targetStage = Number(dot.dataset.stage);
   const go = () => {
